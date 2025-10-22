@@ -1,0 +1,1394 @@
+[
+  {
+    "timestamp": "2025-09-26T01:55:17.628077",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T01:58:06.940002",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T01:58:17.080149",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T02:01:46.247292",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T02:04:47.585897",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T02:06:33.494133",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T02:10:35.871772",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T02:11:20.726502",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T02:21:16.522635",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T02:21:26.998882",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T02:26:28.573411",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T02:44:39.832079",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T02:45:21.658781",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T02:53:10.977214",
+    "filename": "ambulance_annotated_20250926_024433.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6133122444152832,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6133122444152832,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T02:53:53.133620",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T02:57:21.012667",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T02:57:35.239274",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:02:39.743375",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:04:38.542410",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:05:02.836010",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:08:19.299616",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:09:10.655765",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:32:58.987879",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:33:05.927212",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:33:32.729267",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:33:46.957168",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:34:39.707044",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:34:52.132427",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:35:35.668915",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:39:41.349232",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:40:59.942762",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:41:58.632235",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:42:42.073015",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:43:57.451686",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:44:33.868993",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:45:28.358916",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:54:41.058641",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:54:50.904752",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:55:26.415035",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:55:55.105454",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:56:55.788306",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:58:02.172444",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:59:08.770041",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T03:59:37.442882",
+    "filename": "ambulance.jpg",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9310500621795654,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T04:01:08.367076",
+    "filename": "IMG-20200907-WA0018.jpg",
+    "emergency_detected": false,
+    "detected_classes": [],
+    "emergency_details": []
+  },
+  {
+    "timestamp": "2025-09-26T10:11:27.949396",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T10:27:48.202090",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T10:30:40.691712",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T12:29:57.496446",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T12:37:53.968233",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T12:41:03.590029",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T12:48:32.092198",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T12:51:04.025191",
+    "filename": "1319447.jpeg",
+    "emergency_detected": false,
+    "detected_classes": [],
+    "emergency_details": []
+  },
+  {
+    "timestamp": "2025-09-26T12:52:05.501471",
+    "filename": "ambulance_PNG31.png",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9691892266273499,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9691892266273499,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-09-26T13:15:27.546647",
+    "filename": "ambulance_PNG31.png",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.9691892266273499,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.9691892266273499,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  }
+]

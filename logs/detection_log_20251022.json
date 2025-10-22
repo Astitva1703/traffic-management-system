@@ -1,0 +1,49 @@
+[
+  {
+    "timestamp": "2025-10-22T19:46:33.150817",
+    "filename": "IMG-20200907-WA0018.jpg",
+    "emergency_detected": false,
+    "detected_classes": [],
+    "emergency_details": []
+  },
+  {
+    "timestamp": "2025-10-22T19:49:13.412605",
+    "filename": "DSCN6240.JPG",
+    "emergency_detected": false,
+    "detected_classes": [],
+    "emergency_details": []
+  },
+  {
+    "timestamp": "2025-10-22T19:52:19.885818",
+    "filename": "ambulance.webp",
+    "emergency_detected": true,
+    "detected_classes": [
+      {
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "is_emergency": true
+      }
+    ],
+    "emergency_details": [
+      {
+        "type": "ambulance",
+        "class": "ambulance",
+        "confidence": 0.6526585817337036,
+        "detection_method": "roboflow_prediction"
+      },
+      {
+        "type": "ambulance",
+        "class": "emergency_from_filename_ambulance",
+        "confidence": 1.0,
+        "detection_method": "filename_analysis"
+      }
+    ]
+  },
+  {
+    "timestamp": "2025-10-22T19:52:43.966620",
+    "filename": "1282433.jpg",
+    "emergency_detected": false,
+    "detected_classes": [],
+    "emergency_details": []
+  }
+]

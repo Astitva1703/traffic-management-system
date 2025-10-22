@@ -1,0 +1,840 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Management System - Emergency Vehicle Detection</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            color: #333;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.1rem;
+        }
+
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr 200px 1fr;
+            gap: 30px;
+            align-items: start;
+        }
+
+        .upload-section {
+            background: #f8f9ff;
+            padding: 30px;
+            border-radius: 15px;
+            border: 2px dashed #ccc;
+            transition: all 0.3s ease;
+        }
+
+        .upload-section.dragover {
+            border-color: #667eea;
+            background: #f0f4ff;
+            transform: translateY(-2px);
+        }
+
+        .file-input-container {
+            position: relative;
+            margin-bottom: 20px;
+        }
+
+        .file-input {
+            display: none;
+        }
+
+        .file-input-label {
+            display: block;
+            padding: 15px 30px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+            text-align: center;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .file-input-label:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+        }
+
+        .upload-btn {
+            width: 100%;
+            padding: 12px;
+            background: #28a745;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .upload-btn:hover:not(:disabled) {
+            background: #218838;
+            transform: translateY(-1px);
+        }
+
+        .upload-btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+
+        .traffic-light-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .traffic-light {
+            background: #333;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .light {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin: 10px 0;
+            border: 3px solid #555;
+            transition: all 0.5s ease;
+            box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .red-light {
+            background: #444;
+        }
+
+        .red-light.active {
+            background: #ff4444;
+            box-shadow: 0 0 30px #ff4444, inset 0 0 20px rgba(255, 68, 68, 0.3);
+        }
+
+        .yellow-light {
+            background: #444;
+        }
+
+        .yellow-light.active {
+            background: #ffff44;
+            box-shadow: 0 0 30px #ffff44, inset 0 0 20px rgba(255, 255, 68, 0.3);
+        }
+
+        .green-light {
+            background: #444;
+        }
+
+        .green-light.active {
+            background: #44ff44;
+            box-shadow: 0 0 30px #44ff44, inset 0 0 20px rgba(68, 255, 68, 0.3);
+            animation: pulse 1s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+
+        .results-section {
+            background: #f8f9ff;
+            padding: 30px;
+            border-radius: 15px;
+        }
+
+        .image-display {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .image-display img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .image-display img:hover {
+            transform: scale(1.05);
+        }
+
+        .section-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .status-indicator {
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: 600;
+            text-align: center;
+            margin-bottom: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .status-normal {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .status-emergency {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+            animation: emergencyBlink 1s infinite;
+        }
+
+        .status-warning {
+            background: #fff3cd;
+            color: #856404;
+            border: 1px solid #ffeaa7;
+        }
+
+        .status-connecting {
+            background: #d1ecf1;
+            color: #0c5460;
+            border: 1px solid #bee5eb;
+        }
+
+        @keyframes emergencyBlink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+
+        .loading {
+            text-align: center;
+            padding: 20px;
+            color: #666;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 10px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .predictions-list {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            margin-top: 15px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .prediction-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .prediction-item:last-child {
+            border-bottom: none;
+        }
+
+        .emergency-vehicle {
+            color: #dc3545;
+            font-weight: 600;
+        }
+
+        .emergency-details {
+            background: #fff;
+            border: 2px solid #dc3545;
+            border-radius: 10px;
+            padding: 15px;
+            margin-top: 15px;
+        }
+
+        .emergency-details h4 {
+            color: #dc3545;
+            margin-bottom: 10px;
+        }
+
+        .emergency-item {
+            background: #f8d7da;
+            padding: 8px 12px;
+            margin: 5px 0;
+            border-radius: 5px;
+            border-left: 4px solid #dc3545;
+        }
+
+        .debug-info {
+            background: #e9ecef;
+            border: 1px solid #ced4da;
+            border-radius: 5px;
+            padding: 10px;
+            margin: 10px 0;
+            font-family: monospace;
+            font-size: 12px;
+            max-height: 200px;
+            overflow-y: auto;
+        }
+
+        .retry-btn {
+            background: #ffc107;
+            color: #212529;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        .retry-btn:hover {
+            background: #e0a800;
+        }
+
+        @media (max-width: 768px) {
+            .main-content {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .container {
+                margin: 10px;
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚦 Traffic Management System</h1>
+            <p class="subtitle">Emergency Vehicle Detection using AI</p>
+        </div>
+
+        <div class="main-content">
+            <!-- Upload Section -->
+            <div class="upload-section" id="uploadSection">
+                <h2 class="section-title">📤 Upload Vehicle Image</h2>
+                <div class="file-input-container">
+                    <input type="file" id="imageInput" class="file-input" accept="image/*">
+                    <label for="imageInput" class="file-input-label">
+                        Choose Image File
+                    </label>
+                </div>
+                <button onclick="uploadAndDetect()" class="upload-btn" id="uploadBtn" disabled>
+                    🔍 Analyze Traffic
+                </button>
+                
+                <div id="originalImageContainer" class="image-display" style="display: none;">
+                    <h3 class="section-title">Original Image:</h3>
+                    <img id="originalImage" alt="Uploaded image">
+                </div>
+            </div>
+
+            <!-- Traffic Light Section -->
+            <div class="traffic-light-container">
+                <div class="traffic-light">
+                    <div class="light red-light active" id="redLight"></div>
+                    <div class="light yellow-light" id="yellowLight"></div>
+                    <div class="light green-light" id="greenLight"></div>
+                </div>
+            </div>
+
+            <!-- Results Section -->
+            <div class="results-section">
+                <h2 class="section-title">📊 Detection Results</h2>
+                
+                <div id="statusIndicator" class="status-indicator status-connecting">
+                    🔄 Connecting to Backend Server...
+                </div>
+
+                <!-- System Status Hidden -->
+                <div id="systemStats" class="predictions-list" style="margin-top: 15px; display: none;">
+                    <h4 style="margin-bottom: 10px;">🖥️ System Status:</h4>
+                    <div id="systemStatsContent"></div>
+                </div>
+
+                <div id="loadingContainer" class="loading" style="display: none;">
+                    <div class="spinner"></div>
+                    <p>Analyzing image with AI...</p>
+                </div>
+
+                <div id="resultsContainer" style="display: none;">
+                    <div id="annotatedImageContainer" class="image-display">
+                        <h3 class="section-title">🎯 Annotated Results:</h3>
+                        <img id="annotatedImage" alt="Annotated image">
+                    </div>
+
+                    <div id="emergencyDetailsContainer" style="display: none;" class="emergency-details">
+                        <h4>🚨 Emergency Vehicle Details:</h4>
+                        <div id="emergencyDetailsList"></div>
+                    </div>
+
+                    <div id="predictionsContainer" class="predictions-list">
+                        <h4 style="margin-bottom: 10px;">Detected Vehicles:</h4>
+                        <div id="predictionsList"></div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const BACKEND_URL = 'http://127.0.0.1:5000';
+        let currentFile = null;
+        let debugMode = false; // Set to false for normal operation
+
+        // Test backend connection on page load
+        async function testBackendConnection() {
+            try {
+                const response = await fetch(`${BACKEND_URL}/health`, {
+                    method: 'GET',
+                    mode: 'cors'
+                });
+                
+                if (response.ok) {
+                    const data = await response.json();
+                    console.log('Backend connection successful:', data);
+                    
+                    const statusIndicator = document.getElementById('statusIndicator');
+                    if (data.model_loaded) {
+                        statusIndicator.className = 'status-indicator status-normal';
+                        statusIndicator.textContent = '✅ System Ready - AI Model Loaded Successfully';
+                        
+                        // Load system stats (optional)
+                        // loadSystemStats(); // Commented out to hide system status
+                    } else {
+                        statusIndicator.className = 'status-indicator status-warning';
+                        statusIndicator.textContent = '⚠️ System Connected - AI Model Loading Failed';
+                        console.warn('Model error:', data.model_error);
+                    }
+                } else {
+                    console.error('Backend connection failed with status:', response.status);
+                    showConnectionError('Server responded with error: ' + response.status);
+                }
+            } catch (error) {
+                console.error('Backend connection error:', error);
+                showConnectionError('Connection failed: ' + error.message);
+            }
+        }
+
+        function showConnectionError(details) {
+            const statusIndicator = document.getElementById('statusIndicator');
+            statusIndicator.className = 'status-indicator status-emergency';
+            statusIndicator.textContent = `❌ Backend Connection Failed - ${details}`;
+            
+            // Add retry button
+            const retryBtn = document.createElement('button');
+            retryBtn.className = 'retry-btn';
+            retryBtn.textContent = '🔄 Retry Connection';
+            retryBtn.onclick = () => {
+                statusIndicator.textContent = '🔄 Retrying connection...';
+                statusIndicator.className = 'status-indicator status-connecting';
+                setTimeout(testBackendConnection, 1000);
+            };
+            statusIndicator.parentNode.appendChild(retryBtn);
+        }
+
+        // Test connection when page loads
+        window.addEventListener('load', testBackendConnection);
+
+        // File input handling
+        document.getElementById('imageInput').addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (file) {
+                handleFileSelection(file);
+            }
+        });
+
+        function handleFileSelection(file) {
+            currentFile = file;
+            document.getElementById('uploadBtn').disabled = false;
+            
+            // Preview original image
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const originalImage = document.getElementById('originalImage');
+                originalImage.src = e.target.result;
+                document.getElementById('originalImageContainer').style.display = 'block';
+            };
+            reader.readAsDataURL(file);
+            
+            // Update label text
+            document.querySelector('.file-input-label').textContent = `Selected: ${file.name}`;
+            
+            // Hide previous results
+            document.getElementById('resultsContainer').style.display = 'none';
+            
+            logDebug(`File selected: ${file.name} (${file.size} bytes)`);
+        }
+
+        // Drag and drop functionality
+        const uploadSection = document.getElementById('uploadSection');
+
+        uploadSection.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadSection.classList.add('dragover');
+        });
+
+        uploadSection.addEventListener('dragleave', (e) => {
+            e.preventDefault();
+            uploadSection.classList.remove('dragover');
+        });
+
+        uploadSection.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadSection.classList.remove('dragover');
+            
+            const files = e.dataTransfer.files;
+            if (files.length > 0 && files[0].type.startsWith('image/')) {
+                handleFileSelection(files[0]);
+            }
+        });
+
+        // Traffic light control
+        function setTrafficLight(color) {
+            const lights = ['red', 'yellow', 'green'];
+            
+            lights.forEach(light => {
+                const element = document.getElementById(`${light}Light`);
+                element.classList.remove('active');
+            });
+            
+            if (color) {
+                document.getElementById(`${color}Light`).classList.add('active');
+            }
+        }
+
+        // Upload and detect function with improved error handling
+        async function uploadAndDetect() {
+            if (!currentFile) {
+                alert('Please select an image first!');
+                return;
+            }
+
+            // Show loading state
+            document.getElementById('loadingContainer').style.display = 'block';
+            document.getElementById('resultsContainer').style.display = 'none';
+            document.getElementById('uploadBtn').disabled = true;
+            document.getElementById('uploadBtn').textContent = '🔄 Analyzing...';
+
+            // Set traffic light to yellow (processing)
+            setTrafficLight('yellow');
+
+            const formData = new FormData();
+            formData.append('image', currentFile);
+
+            logDebug(`Starting upload: ${currentFile.name}`);
+
+            try {
+                const controller = new AbortController();
+                const timeoutId = setTimeout(() => controller.abort(), 60000); // 60 second timeout
+
+                const response = await fetch(`${BACKEND_URL}/predict`, {
+                    method: 'POST',
+                    body: formData,
+                    mode: 'cors',
+                    headers: {
+                        // Don't set Content-Type for FormData, let browser set it with boundary
+                    },
+                    signal: controller.signal
+                });
+
+                clearTimeout(timeoutId);
+                logDebug(`Upload response status: ${response.status}`);
+
+                if (!response.ok) {
+                    const errorText = await response.text();
+                    throw new Error(`HTTP ${response.status}: ${errorText}`);
+                }
+
+                const result = await response.json();
+                logDebug('Success response received');
+                logDebug(`Response data: ${JSON.stringify(result, null, 2)}`);
+                
+                // Hide loading
+                document.getElementById('loadingContainer').style.display = 'none';
+                
+                // Update traffic light and status based on emergency detection
+                if (result.emergency_detected) {
+                    setTrafficLight('green');
+                    const statusIndicator = document.getElementById('statusIndicator');
+                    statusIndicator.className = 'status-indicator status-emergency';
+                    statusIndicator.textContent = '🚨 EMERGENCY VEHICLE DETECTED - Green Light Activated!';
+                    
+                    // Show emergency details
+                    displayEmergencyDetails(result.emergency_details || []);
+                } else {
+                    setTrafficLight('red');
+                    const statusIndicator = document.getElementById('statusIndicator');
+                    statusIndicator.className = 'status-indicator status-normal';
+                    statusIndicator.textContent = '🟢 Normal Traffic - No Emergency Vehicles Detected';
+                    
+                    // Hide emergency details
+                    document.getElementById('emergencyDetailsContainer').style.display = 'none';
+                }
+
+                // Show annotated image
+                if (result.annotated_image) {
+                    logDebug('Displaying annotated image');
+                    const annotatedImage = document.getElementById('annotatedImage');
+                    annotatedImage.src = result.annotated_image;
+                    document.getElementById('resultsContainer').style.display = 'block';
+                    logDebug('Results container shown');
+                } else {
+                    logDebug('No annotated image in response');
+                }
+
+                // Display predictions
+                displayPredictions(result.detected_classes || []);
+
+
+                logDebug('Analysis completed successfully');
+
+            } catch (error) {
+                logDebug(`Upload error: ${error.message}`);
+                document.getElementById('loadingContainer').style.display = 'none';
+                
+                // Show specific error message
+                let errorMessage = 'Analysis failed';
+                let errorDetails = error.message;
+                
+                if (error.name === 'AbortError') {
+                    errorMessage = 'Request timeout';
+                    errorDetails = 'The analysis took too long. Please try with a smaller image.';
+                } else if (error.message.includes('Failed to fetch') || error.message.includes('NetworkError')) {
+                    errorMessage = 'Connection Error';
+                    errorDetails = `Cannot reach backend server at ${BACKEND_URL}. Make sure the Flask server is running.`;
+                } else if (error.message.includes('413')) {
+                    errorMessage = 'File too large';
+                    errorDetails = 'Please use an image smaller than 16MB.';
+                } else if (error.message.includes('500')) {
+                    errorMessage = 'Server Error';
+                    errorDetails = 'Internal server error. Check the Flask server logs.';
+                }
+                
+                alert(`${errorMessage}\n\n${errorDetails}`);
+                setTrafficLight('red');
+                
+                // Update status indicator
+                const statusIndicator = document.getElementById('statusIndicator');
+                statusIndicator.className = 'status-indicator status-emergency';
+                statusIndicator.textContent = `❌ ${errorMessage}`;
+            } finally {
+                document.getElementById('uploadBtn').disabled = false;
+                document.getElementById('uploadBtn').textContent = '🔍 Analyze Traffic';
+            }
+        }
+
+        // Display emergency details
+        function displayEmergencyDetails(emergencyDetails) {
+            const container = document.getElementById('emergencyDetailsContainer');
+            const detailsList = document.getElementById('emergencyDetailsList');
+            
+            if (emergencyDetails && emergencyDetails.length > 0) {
+                detailsList.innerHTML = '';
+                emergencyDetails.forEach(detail => {
+                    const item = document.createElement('div');
+                    item.className = 'emergency-item';
+                    item.innerHTML = `
+                        <strong>Type:</strong> ${detail.type || 'Unknown'} | 
+                        <strong>Class:</strong> ${detail.class || 'Unknown'} | 
+                        <strong>Confidence:</strong> ${(detail.confidence * 100).toFixed(1)}% | 
+                        <strong>Method:</strong> ${detail.detection_method || 'Unknown'}
+                    `;
+                    detailsList.appendChild(item);
+                });
+                container.style.display = 'block';
+            } else {
+                container.style.display = 'none';
+            }
+        }
+
+        // Display predictions
+        function displayPredictions(detectedClasses) {
+            const predictionsList = document.getElementById('predictionsList');
+            predictionsList.innerHTML = '';
+
+            if (!detectedClasses || detectedClasses.length === 0) {
+                predictionsList.innerHTML = '<p style="color: #666; text-align: center;">No vehicles detected</p>';
+                return;
+            }
+
+            // Handle both string format and object format
+            detectedClasses.forEach(classInfo => {
+                const item = document.createElement('div');
+                item.className = 'prediction-item';
+                
+                let className, confidence, isEmergency;
+                
+                if (typeof classInfo === 'string') {
+                    // Format: "class_name (confidence)"
+                    const match = classInfo.match(/^(.+?)\s*\(([0-9.]+)\)$/);
+                    if (match) {
+                        className = match[1].trim();
+                        confidence = parseFloat(match[2]);
+                        isEmergency = false; // Will be determined below
+                    } else {
+                        className = classInfo;
+                        confidence = 0;
+                        isEmergency = false;
+                    }
+                } else if (typeof classInfo === 'object') {
+                    className = classInfo.class || 'Unknown';
+                    confidence = classInfo.confidence || 0;
+                    isEmergency = classInfo.is_emergency || false;
+                }
+                
+                // Check if it's an emergency vehicle
+                const emergencyKeywords = ['ambulance', 'fire', 'police', 'emergency'];
+                if (!isEmergency) {
+                    isEmergency = emergencyKeywords.some(keyword => 
+                        className.toLowerCase().includes(keyword.toLowerCase())
+                    );
+                }
+                
+                item.innerHTML = `
+                    <span class="${isEmergency ? 'emergency-vehicle' : ''}">
+                        ${isEmergency ? '🚨 ' : '🚗 '}${className}
+                    </span>
+                    <span>${confidence.toFixed(2)}${typeof classInfo === 'string' ? '' : '%'}</span>
+                `;
+                
+                predictionsList.appendChild(item);
+            });
+        }
+
+
+        // Load system statistics
+        async function loadSystemStats() {
+            try {
+                const response = await fetch(`${BACKEND_URL}/stats`);
+                if (response.ok) {
+                    const stats = await response.json();
+                    displaySystemStats(stats);
+                }
+            } catch (error) {
+                console.warn('Failed to load system stats:', error);
+            }
+        }
+
+        // Display system statistics
+        function displaySystemStats(stats) {
+            const statsContainer = document.getElementById('systemStatsContent');
+            const statsDiv = document.getElementById('systemStats');
+            
+            if (!stats || !stats.system_performance) {
+                statsDiv.style.display = 'none';
+                return;
+            }
+
+            const perf = stats.system_performance;
+            const statsHtml = [
+                `Total Detections: ${stats.total_outputs || 0}`,
+                `Emergency Count: ${stats.emergency_count || 0}`,
+                `CPU Usage: ${perf.cpu_usage || 'N/A'}`,
+                `Memory Usage: ${perf.memory_usage || 'N/A'}`,
+                `Server Uptime: ${stats.server_uptime ? Math.round(stats.server_uptime / 60) + ' minutes' : 'N/A'}`
+            ];
+
+            statsContainer.innerHTML = statsHtml.map(stat => 
+                `<div class="prediction-item"><span>${stat}</span></div>`
+            ).join('');
+            
+            statsDiv.style.display = 'block';
+        }
+
+        // Initialize traffic light to red on page load
+        setTrafficLight('red');
+
+        // Debug logging function
+        function logDebug(message) {
+            if (debugMode) {
+                console.log(`[DEBUG] ${message}`);
+                // Also show on page for easier debugging
+                const debugDiv = document.getElementById('debugInfo') || createDebugDiv();
+                debugDiv.innerHTML += `<div>${new Date().toLocaleTimeString()}: ${message}</div>`;
+                debugDiv.scrollTop = debugDiv.scrollHeight;
+            }
+        }
+
+        function createDebugDiv() {
+            const debugDiv = document.createElement('div');
+            debugDiv.id = 'debugInfo';
+            debugDiv.className = 'debug-info';
+            debugDiv.style.position = 'fixed';
+            debugDiv.style.top = '10px';
+            debugDiv.style.right = '10px';
+            debugDiv.style.width = '300px';
+            debugDiv.style.height = '200px';
+            debugDiv.style.zIndex = '9999';
+            debugDiv.style.backgroundColor = 'rgba(0,0,0,0.8)';
+            debugDiv.style.color = 'white';
+            debugDiv.style.fontSize = '12px';
+            debugDiv.style.padding = '10px';
+            debugDiv.style.borderRadius = '5px';
+            debugDiv.style.overflow = 'auto';
+            document.body.appendChild(debugDiv);
+            return debugDiv;
+        }
+
+        // Enable debug mode by adding ?debug=1 to URL
+        const urlParams = new URLSearchParams(window.location.search);
+        if (urlParams.get('debug') === '1') {
+            debugMode = true;
+            logDebug('Debug mode enabled');
+        }
+    </script>
+</body>
+</html>
